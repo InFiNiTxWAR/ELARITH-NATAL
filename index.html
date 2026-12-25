@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07110e">
+  <meta name="description" content="As bênçãos de Natal de Elarith.">
+  <title>As Bênçãos de Elarith — Natal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main>
+    <section class="screen intro-screen active" id="introScreen">
+      <div class="eyebrow"><span class="eyebrow-line"></span> Uma dádiva divina <span class="eyebrow-line"></span></div>
+      <div class="intro-emblem">✧</div>
+      <p class="overline">Na noite em que a vida floresce</p>
+      <h1>As bênçãos<br><em>de Elarith</em></h1>
+      <p class="intro-copy">Há presentes que não são feitos para serem possuídos.<br>São feitos para transformar aqueles que os recebem.</p>
+      <div class="name-panel">
+        <label for="characterName">Antes de receber sua bênção, diga-nos seu nome.</label>
+        <input id="characterName" type="text" maxlength="50" placeholder="Nome do seu personagem" autocomplete="off">
+        <button class="primary-button" id="beginButton">Aproximar-se da luz <span>→</span></button>
+        <p class="small-note">A escolha será individual. Compartilhe sua decisão com o grupo ao final.</p>
+      </div>
+      <div class="season-mark">✦ &nbsp; FELIZ NATAL &nbsp; ✦</div>
+    </section>
+
+    <section class="screen reveal-screen" id="revealScreen">
+      <div class="reveal-heading">
+        <p class="overline">Elarith voltou seus olhos para você</p>
+        <h2>Três dádivas.<br><em>Três caminhos.</em></h2>
+        <p>Que sua escolha floresça.</p>
+      </div>
+      <div class="reveal-stage">
+        <div class="reveal-tree">✧</div>
+        <div class="reveal-cards">
+          <article class="reveal-card" style="--delay: .2s"><span class="reveal-number">I</span><div class="gift-icon">✺</div><h3>Crescimento<br>Harmonioso</h3><p>Uma força que floresce em todos.</p><span class="reveal-status">PARA TODOS</span></article>
+          <article class="reveal-card featured" style="--delay: .85s"><span class="reveal-number">II</span><div class="gift-icon">♧</div><h3>Ramo do Primeiro<br>Florescimento</h3><p>Um fragmento da primeira árvore.</p><span class="reveal-status">UM ÚNICO PORTADOR</span></article>
+          <article class="reveal-card" style="--delay: 1.5s"><span class="reveal-number">III</span><div class="gift-icon">❋</div><h3>Manifestação do<br>Primeiro Florescimento</h3><p>O poder de mudar o destino.</p><span class="reveal-status">UM ÚNICO ESCOLHIDO</span></article>
+        </div>
+      </div>
+      <button class="primary-button" id="toGiftsButton">Conhecer as bênçãos <span>→</span></button>
+    </section>
+
+    <section class="screen gifts-screen" id="giftsScreen">
+      <header class="topbar">
+        <div class="mini-brand">✧ ELARITH</div>
+        <div class="player-chip">PERSONAGEM <strong id="playerNameDisplay"></strong></div>
+      </header>
+      <div class="section-heading">
+        <p class="overline">Os presentes da deusa</p>
+        <h2>Escolha seu <em>florescimento</em></h2>
+        <p>Os atributos são concedidos a todos. Os outros dois presentes são únicos: escolha com responsabilidade e converse com seu grupo.</p>
+      </div>
+      <div class="gift-grid">
+        <button class="gift-card" data-gift="attributes">
+          <span class="card-index">01 / UNIVERSAL</span><span class="card-art art-attributes">✺</span>
+          <span class="card-title">Crescimento Harmonioso</span>
+          <span class="card-description">+5 pontos permanentes de atributos para seu personagem.</span>
+          <span class="card-action">Ver bênção <b>↗</b></span>
+        </button>
+        <button class="gift-card" data-gift="staff">
+          <span class="card-index">02 / EXCLUSIVO</span><span class="card-art art-staff">♧</span>
+          <span class="card-title">Ramo do Primeiro Florescimento</span>
+          <span class="card-description">Um artefato lendário, ligado à devoção e à essência de Elarith.</span>
+          <span class="card-action">Ver artefato <b>↗</b></span>
+        </button>
+        <button class="gift-card" data-gift="manifestation">
+          <span class="card-index">03 / EXCLUSIVO</span><span class="card-art art-manifestation">❋</span>
+          <span class="card-title">Manifestação do Primeiro Florescimento</span>
+          <span class="card-description">Uma habilidade divina com três formas: cura, ataque ou proteção.</span>
+          <span class="card-action">Ver habilidade <b>↗</b></span>
+        </button>
+      </div>
+      <div class="choice-note"><span>✧</span> A escolha é individual e não reserva o presente para você. Os presentes exclusivos precisam ser combinados entre os jogadores.</div>
+      <button class="text-button" id="backToIntro">← Voltar ao início</button>
+    </section>
+
+    <section class="screen final-screen" id="finalScreen">
+      <div class="final-spark">✧</div>
+      <p class="overline">Sua decisão foi registrada nesta página</p>
+      <h2>Que sua escolha<br><em>floresça.</em></h2>
+      <p class="final-intro" id="finalIntro"></p>
+      <div class="summary-card">
+        <span class="summary-label">SUA ESCOLHA</span>
+        <h3 id="finalGiftTitle"></h3>
+        <p id="finalGiftSummary"></p>
+        <div class="summary-character">PORTADOR / ESCOLHIDO <strong id="finalCharacter"></strong></div>
+      </div>
+      <p class="share-instruction">Compartilhe sua escolha no grupo do RPG para que todos possam organizar a distribuição dos presentes.</p>
+      <button class="primary-button whatsapp-button" id="whatsappButton"><span>Compartilhar no WhatsApp</span> ↗</button>
+      <button class="secondary-button" id="restartButton">Refazer minha escolha</button>
+      <p class="small-note">O compartilhamento abrirá o WhatsApp com a mensagem pronta. Você poderá escolher o grupo e confirmar o envio.</p>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true">
+    <article class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Fechar">×</button>
+      <div class="modal-scroll">
+        <p class="overline" id="modalKicker"></p>
+        <h2 id="modalTitle"></h2>
+        <div class="modal-content" id="modalContent"></div>
+        <div class="modal-footer">
+          <p id="modalAvailability"></p>
+          <button class="primary-button" id="chooseButton">Escolher esta bênção <span>→</span></button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
